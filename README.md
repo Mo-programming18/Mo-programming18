@@ -68,6 +68,7 @@
   <img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white" alt="Assembly Language" />
   <img src="https://img.shields.io/badge/Emulator-607D8B?style=for-the-badge&logo=android&logoColor=white" alt="Emulator" />
 <img src="https://img.shields.io/badge/DOSBox-000000?style=for-the-badge&logo=dosbox&logoColor=white" alt="DOSBox" />
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
 
 </p>
 
