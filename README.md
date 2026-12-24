@@ -65,6 +65,8 @@
   <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
   <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
 <img src="https://img.shields.io/badge/Seed_Labs-2C3E50?style=for-the-badge&logo=linux&logoColor=white" alt="Seed Labs" />
+  <img src="https://img.shields.io/badge/Emulator-607D8B?style=for-the-badge&logo=android&logoColor=white" alt="Emulator" />
+<img src="https://img.shields.io/badge/DOSBox-000000?style=for-the-badge&logo=dosbox&logoColor=white" alt="DOSBox" />
 </p>
 
 ### 🔗 Connect With Me
